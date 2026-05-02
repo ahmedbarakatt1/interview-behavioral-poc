@@ -1,0 +1,12 @@
+opencv-python
+mediapipe==0.10.9
+feat
+speechbrain
+librosa
+openai-whisper
+soundfile
+numpy
+scipy
+torch
+torchvision
+torchaudio
